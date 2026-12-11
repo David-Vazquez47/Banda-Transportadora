@@ -1,0 +1,11 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"10-21092016-091377";"";
+"REFERENCE";"6305";"";
+"TraceParts.PartVersion";"1.4.0";"";
+"TraceParts.InstanceId";"10-21092016-0913772QERNQJW7NVT8VIJ97I4SED1N";"";
+"TraceParts.PartTitle";"Deep groove ball bearings, single row";"";
+"SUPPLIER";"SKF";"";
+"DESIGN";"Single row deep groove ball bearing, Bore Ø 25 mm, Outside Ø 62 mm";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"MASS";"0.227";"";

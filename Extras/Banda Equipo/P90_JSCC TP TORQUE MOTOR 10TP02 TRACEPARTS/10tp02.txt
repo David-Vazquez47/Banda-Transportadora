@@ -1,0 +1,10 @@
+﻿"Symbol";"Value";"Unit";
+"TraceParts.PartNumber";"90-21072023-033654";"";
+"REFERENCE";"10tp02";"";
+"TraceParts.PartTitle";"TP torque motor 10tp02";"";
+"TraceParts.InstanceId";"90-21072023-0336542N3XX9WWY2MK673V115V3T3RA";"";
+"SUPPLIER";"JSCC group";"";
+"DESIGN";"TP torque motor 10tp02";"";
+"TRACEPARTS";"TRACEPARTS";"";
+"TraceParts.PartLanguage";"en";"";
+"TraceParts.PartVersion";"1.0.0";"";

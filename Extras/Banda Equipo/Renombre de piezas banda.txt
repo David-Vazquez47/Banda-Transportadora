@@ -1,0 +1,32 @@
+CAMBIO DE NOMBRES PIEZAS DE SOLID BANDA TRANSPORTADORA
+
+--------------------------PIEZAS-----------------------------------------------------------------------------------------------
+1. E010_Perfil 45x45x900mm --------------------------> P10_Perfil 45x45x900mm
+2. E011 Perfil 40mm ---------------------------------> Perfil Aluminio 40x40mm
+3. E012 Perfil Travesaño croto 40mm x 250mm ---------> P12_Perfil Travesaño corto 40mm x 250mm
+4. E013 Perfil Travesaño largo 40mm x 529mm ---------> P13_Perfil Travesaño largo 40mm x 529mm
+5. E14_Escuadra para travesaños ---------------------> P14_Escuadra para travesaños
+6. E077_Tornillo Escuadras --------------------------> P15_Tornillo Escuadras Travesaños
+7. E020_Placa vertical para union de perfiles--------> P20_Placa vertical para union de perfiles
+8. E050_Tornillo fijacion solera --------------------> P30_Tornillo fijacion solera
+9. E040_Roldana tres cuartos ------------------------> P40_Roldana tres cuartos
+10. E030_Tuerca T------------------------------------> P50_Tuerca T
+11. E052_Tornillo fijacion solera y patas de mesa ---> P30_Tornillo fijacion solera y patas de mesa
+12. E060_Chumacera Izquierda ------------------------> P40_Chumacera Izquierda
+13. E070_Chumacera Derecha --------------------------> P41_Chumacera Derecha
+14. E61_skf_bearing_6305_2_ -------------------------> P42_skf_bearing_6305_2
+15. E071_Tensor Chumacera ---------------------------> P43_Tensor Chumacera
+16. E072_Tornillo fijación de tensor de chumacera ---> P44_Tornillo fijacion de tensor de chumacera
+17. E073_Tornillo tensor Chumacera ------------------> P45_Tornillo tensor Chumacera
+18. E074_Contratuerca tensor ------------------------> P46_Contratuerca tensor
+19. E076_Tornillo fijacion chumacera ----------------> P47_Tornillo fijacion chumacera
+20. E041_Roldana 10mm -------------------------------> P48_Roldana 10mm
+21. E075_Placa tensor -------------------------------> P50_Angulo tensor banda
+22. E080_Base barandilla ----------------------------> P60_Barandal
+23. E081_Angulo fijacion barandilla -----------------> P61_Angulo fijacion barandal
+24. E080_Rodillo ------------------------------------> P70_Rodillo
+25. E090_Banda de PVC rigido ------------------------> P80_Banda de PVC rigido
+25. C clamp o sargento para sensores ----------------> P100_C clamp o sargento para sensores
+
+-------------------------ENSAMBLES---------------------------------------------------------------------------------------------
+Ensamblaje Escuadras para trabesaños ---> E3_Escuadras para trabesaños

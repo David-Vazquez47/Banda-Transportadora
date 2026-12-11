@@ -1,0 +1,14 @@
+﻿"Symbol";"Value";"Unit";
+"BORE";"10";"";
+"MATERIAL";"Stainless steel";"";
+"SUPPLIER";"AZ Pneumatica s.r.l.";"";
+"FUNCTION";"Single acting front spring without pneumatic cushoning";"";
+"STROKE";"10";"";
+"TraceParts.PartLanguage";"en";"";
+"DESIGN";"Minicylinders ISO 6432, Piston-rod: Stainless steel, Seals: NBR,  Execution: Non-magnetic,  Function: Single acting front spring without pneumatic cushoning, Bore: 10 - M21S10100010";"";
+"TraceParts.InstanceId";"33-13012022-070656A4QSEK8YYJIIP4NOQW5U1V730";"";
+"TraceParts.PartTitle";"Minicylinders ISO 6432, Piston-rod: Stainless steel, Seals: NBR,  Execution: Non-magnetic,  Function: Single acting front spring without pneumatic cushoning, Bore: 10 - M21S10100010";"";
+"SEALS";"NBR";"";
+"REFERENCE";"M21S10100010";"";
+"TraceParts.PartVersion";"1.1.1";"";
+"TraceParts.PartNumber";"33-13012022-070656";"";
